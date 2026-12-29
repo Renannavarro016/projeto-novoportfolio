@@ -608,12 +608,13 @@ footer p {
     }
 
     .hero-image {
-        width: 85%;
+        margin-top: 40px;
+        width: 110%;
         align-self: center;
     }
 
     .image-frame img {
-        height: 380px;
+        height: 300px;
     }
 
     .section {
